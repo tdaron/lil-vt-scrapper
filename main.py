@@ -85,5 +85,5 @@ if __name__ == "__main__":
             
         with open("articles.pkl", "wb") as f:
             pickle.dump(articles, f)
-        # Every 3 hours
-        time.sleep(60*60*3)
+        # Every 5 hours
+        time.sleep(60*60*5)
